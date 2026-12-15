@@ -1,6 +1,8 @@
 # spark_learning
 # pwsh --version
 # pwsh
+
+source .venv/bin/activate
 .venv/bin/Activate.ps1
 
 ---
